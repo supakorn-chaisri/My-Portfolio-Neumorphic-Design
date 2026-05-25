@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio.OS | Resume</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#5f7694",
+                        "tertiary": "#75562b",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e3e2e4",
+                        "on-secondary-container": "#586578",
+                        "surface-container-highest": "#e3e2e4",
+                        "inverse-primary": "#b0c8ea",
+                        "secondary-container": "#d5e4fa",
+                        "secondary-fixed-dim": "#b9c8dd",
+                        "surface-container-low": "#f4f3f6",
+                        "secondary": "#525f72",
+                        "on-surface": "#1b1c1e",
+                        "background": "#faf9fb",
+                        "primary-fixed": "#d1e4ff",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#e8c08b",
+                        "on-primary-fixed": "#001d36",
+                        "surface-container": "#efedf0",
+                        "tertiary-container": "#906f41",
+                        "tertiary-fixed": "#ffddb3",
+                        "on-tertiary-fixed": "#291800",
+                        "on-background": "#1b1c1e",
+                        "surface-dim": "#dbd9dc",
+                        "outline": "#74777e",
+                        "on-tertiary-container": "#fffbff",
+                        "primary-fixed-dim": "#b0c8ea",
+                        "on-tertiary-fixed-variant": "#5d4218",
+                        "on-secondary-fixed": "#0e1c2c",
+                        "inverse-surface": "#2f3032",
+                        "on-error-container": "#93000a",
+                        "surface": "#faf9fb",
+                        "primary": "#465e7b",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#43474d",
+                        "on-secondary-fixed-variant": "#3a4859",
+                        "on-primary-container": "#fdfcff",
+                        "surface-container-high": "#e9e8ea",
+                        "secondary-fixed": "#d5e4fa",
+                        "surface-tint": "#48607d",
+                        "on-primary-fixed-variant": "#304864",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#c3c6ce",
+                        "surface-bright": "#faf9fb",
+                        "inverse-on-surface": "#f2f0f3",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "section-margin": "80px",
+                        "base": "8px",
+                        "element-gap": "24px",
+                        "container-padding": "40px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "headline-xl-mobile": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-xl": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "headline-xl-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #faf9fb;
+            color: #1b1c1e;
+        }
+        .neumorphic-outset {
+            box-shadow: 9px 9px 16px #dbd9dc, -9px -9px 16px #ffffff;
+        }
+        .neumorphic-inset {
+            box-shadow: inset 4px 4px 8px #dbd9dc, inset -4px -4px 8px #ffffff;
+        }
+        .neumorphic-button-active:active {
+            box-shadow: inset 9px 9px 16px #dbd9dc, inset -9px -9px 16px #ffffff;
+            transform: scale(0.98);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .icon-bloom {
+            filter: drop-shadow(0 0 8px rgba(70, 94, 123, 0.4));
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md bg-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar Shell -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-container-padding py-base bg-surface shadow-[9px_9px_16px_#dbd9dc,-9px_-9px_16px_#ffffff]">
+<div class="font-headline-md text-headline-md font-bold text-primary">Portfolio.OS</div>
+<nav class="hidden md:flex items-center gap-4">
+<a class="text-on-surface-variant px-4 py-2 hover:text-primary transition-all duration-300" href="#">Home</a>
+<a class="text-primary font-bold shadow-[inset_4px_4px_8px_#dbd9dc,inset_-4px_-4px_8px_#ffffff] rounded-xl px-4 py-2" href="#">Projects</a>
+<a class="text-on-surface-variant px-4 py-2 hover:text-primary transition-all duration-300" href="#">About</a>
+<a class="text-on-surface-variant px-4 py-2 hover:text-primary transition-all duration-300" href="#">Contact</a>
+</nav>
+<button class="neumorphic-outset neumorphic-button-active px-6 py-2 rounded-xl text-primary font-bold hover:text-primary-container transition-all duration-300">
+            Hire Me
+        </button>
+</header>
+<main class="mt-[120px] mb-section-margin px-container-padding max-w-7xl mx-auto">
+<!-- Hero / About Section -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-section-margin items-center">
+<div class="md:col-span-4 flex justify-center">
+<div class="w-64 h-64 rounded-full neumorphic-outset p-4 flex items-center justify-center overflow-hidden">
+<img alt="Profile Portrait" class="w-full h-full object-cover rounded-full" data-alt="A professional portrait of a creative software engineer in a high-key, minimalist studio environment. The subject is wearing a slate-gray sweater, standing against a clean white background that mimics a soft UI aesthetic. The lighting is diffused and even, creating soft shadows and a calm, approachable mood that perfectly aligns with the portfolio's sophisticated neumorphic design palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAl0X0nZQHPRw8Qy8XiGcZX9OXTft7eIG0P4XbB-i6VrQewunkSJXm0_8bXInx8MDKe_PNgWH7p4ekgUdTVct80F1LDVuGKdoT1bfzzED621dVxyiGWdWZCzi25iuPB_lcVt1kWD8u0wPhRprSUWKW2TV9_g1KV3xRbk5Z0o2tHHtCaa33fC7MUFpIfczydRxE9ZGcb2Aj8TdUEU2Ip3L8nuowQvWfPrtAUD1DgDLXeLvWN-ttvAa5sDQJsamIIKBniVUAziAxnjxgC"/>
+</div>
+</div>
+<div class="md:col-span-8">
+<h1 class="font-headline-xl text-headline-xl text-on-surface mb-4">Hello, I'm Alex.</h1>
+<div class="neumorphic-outset p-8 rounded-3xl">
+<p class="text-body-lg font-body-lg text-secondary mb-6 leading-relaxed">
+                        A Senior Full-Stack Developer and UI Architect dedicated to building tactile digital experiences. I specialize in merging high-performance engineering with sophisticated, soft-touch design aesthetics. With over 8 years of experience, I transform complex requirements into seamless, intuitive products.
+                    </p>
+<div class="flex gap-4">
+<div class="neumorphic-inset px-4 py-2 rounded-full flex items-center gap-2">
+<span class="material-symbols-outlined text-primary icon-bloom" data-icon="location_on">location_on</span>
+<span class="text-label-sm font-label-sm">San Francisco, CA</span>
+</div>
+<div class="neumorphic-inset px-4 py-2 rounded-full flex items-center gap-2">
+<span class="material-symbols-outlined text-primary icon-bloom" data-icon="verified">verified</span>
+<span class="text-label-sm font-label-sm">Open to Work</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Content Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Left Column: Experience & Education -->
+<div class="lg:col-span-8 flex flex-col gap-element-gap">
+<!-- Work Experience -->
+<section class="neumorphic-outset p-8 rounded-3xl">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-8 flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="work">work</span>
+                        Work Experience
+                    </h2>
+<div class="space-y-12">
+<!-- Timeline Item -->
+<div class="relative pl-8 border-l-2 border-surface-variant">
+<div class="absolute -left-[11px] top-0 w-5 h-5 rounded-full bg-surface neumorphic-outset flex items-center justify-center">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+</div>
+<div class="flex flex-col md:flex-row md:justify-between mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">Lead UI Engineer</h3>
+<span class="text-label-sm font-label-sm text-outline px-3 py-1 neumorphic-inset rounded-full h-fit">2021 — Present</span>
+</div>
+<p class="font-body-lg font-bold text-on-surface mb-3">NovaTech Systems</p>
+<p class="text-secondary leading-relaxed">Pioneering the implementation of design-token-driven architectures across global teams. Reduced design-to-production latency by 40% through custom-built component libraries and automated visual regression testing.</p>
+</div>
+<div class="relative pl-8 border-l-2 border-surface-variant">
+<div class="absolute -left-[11px] top-0 w-5 h-5 rounded-full bg-surface neumorphic-outset flex items-center justify-center">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+</div>
+<div class="flex flex-col md:flex-row md:justify-between mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">Senior Frontend Developer</h3>
+<span class="text-label-sm font-label-sm text-outline px-3 py-1 neumorphic-inset rounded-full h-fit">2018 — 2021</span>
+</div>
+<p class="font-body-lg font-bold text-on-surface mb-3">Pixel &amp; Logic Agency</p>
+<p class="text-secondary leading-relaxed">Delivered over 15 high-fidelity web applications for Fortune 500 clients. Led the migration of legacy jQuery stacks to modern React-based micro-frontends.</p>
+</div>
+</div>
+</section>
+<!-- Featured Projects -->
+<section class="neumorphic-outset p-8 rounded-3xl">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-8 flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="rocket_launch">rocket_launch</span>
+                        Featured Projects
+                    </h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-element-gap">
+<!-- Project Card 1 -->
+<div class="group relative overflow-hidden rounded-2xl neumorphic-outset transition-transform duration-300 hover:-translate-y-2">
+<div class="h-48 bg-surface-variant overflow-hidden">
+<img alt="Project One" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A sleek data visualization dashboard interface presented on a high-resolution display in a modern, sunlit home office. The dashboard uses soft-edge cards, subtle shadows, and a sophisticated muted color palette of slate blue and light gray. The environment is minimalist and tranquil, conveying a sense of professional precision and high-end software craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDknr6xqMBI5ohKGX9RTUybsfYx-WE_sgXrBAJaDWi55NYX1rBUE-ViF572NJQ3eYLKWIsstCpENLLHVjkH-tLt19_wKRy68FfrtIrIY09P4T0ZRjliszEhLC15YpX3nwUXjogTgMC4bz7FPLwX9IK6ElDmE5Vlzv-l4ynHCe-usDHEW72Oc3bi87hVyPOCd7XnzqDVpYHprCPM8-Nh7Tw_XZlbXmF70BHjistFNhosWGwwQ1yvEBfGw492GNrIVfZUB7ByXIvhV3jQ"/>
+</div>
+<div class="p-6">
+<h4 class="font-headline-md text-headline-md text-on-surface mb-2">Quantify Analytics</h4>
+<p class="text-body-md text-secondary mb-4">A real-time financial tracking engine with predictive modeling and soft UI data visualization.</p>
+<div class="flex flex-wrap gap-2">
+<span class="neumorphic-inset px-3 py-1 rounded-md text-[12px] font-bold text-primary">REACT</span>
+<span class="neumorphic-inset px-3 py-1 rounded-md text-[12px] font-bold text-primary">D3.JS</span>
+<span class="neumorphic-inset px-3 py-1 rounded-md text-[12px] font-bold text-primary">NODE</span>
+</div>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="group relative overflow-hidden rounded-2xl neumorphic-outset transition-transform duration-300 hover:-translate-y-2">
+<div class="h-48 bg-surface-variant overflow-hidden">
+<img alt="Project Two" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A minimalist mobile application interface for a luxury home automation system, shown on a high-end smartphone. The UI elements are tactile and extruded from the background, featuring elegant typography and soft blue glow accents. The composition is clean and focused, set against a blurred, airy background of a contemporary living space." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3NQE1e_5qqh1FXxp2H0qSvmxFCEmSd1aX3SwDgfcd7yykQ9u16Fcjb48oDjwqa5zay6r-6-rDYIRgdEhKs7aweqyo4jx-zGm-5f7LAxrJKTqS_HLrl2ZUUcNVxC0PSU9FNbkl--m1epDxtEqS-3lKEMOjfLj-rcS35KO8I_YWFRnzIxVEFrr4TgqBL8x4TfVzQvn1x7Y827XlIVAFuAMHPP2F6vf9v_ubFtLIg94V2XnFQzlGeuWiv6NsNzeEhOGwL5oH5WIs_ys5"/>
+</div>
+<div class="p-6">
+<h4 class="font-headline-md text-headline-md text-on-surface mb-2">Lumina OS</h4>
+<p class="text-body-md text-secondary mb-4">A proprietary operating system interface for high-end IoT smart home devices.</p>
+<div class="flex flex-wrap gap-2">
+<span class="neumorphic-inset px-3 py-1 rounded-md text-[12px] font-bold text-primary">FLUTTER</span>
+<span class="neumorphic-inset px-3 py-1 rounded-md text-[12px] font-bold text-primary">GRPC</span>
+<span class="neumorphic-inset px-3 py-1 rounded-md text-[12px] font-bold text-primary">C++</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Skills, Education, Contact -->
+<aside class="lg:col-span-4 flex flex-col gap-element-gap">
+<!-- Programming Skills -->
+<section class="neumorphic-outset p-8 rounded-3xl">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-6">Expertise</h2>
+<div class="space-y-6">
+<div>
+<p class="text-label-sm font-label-sm text-outline uppercase tracking-widest mb-3">Frontend</p>
+<div class="flex flex-wrap gap-3">
+<div class="neumorphic-outset px-4 py-2 rounded-xl text-primary font-bold">React.js</div>
+<div class="neumorphic-outset px-4 py-2 rounded-xl text-primary font-bold">TypeScript</div>
+<div class="neumorphic-outset px-4 py-2 rounded-xl text-primary font-bold">Next.js</div>
+<div class="neumorphic-outset px-4 py-2 rounded-xl text-primary font-bold">Tailwind CSS</div>
+</div>
+</div>
+<div>
+<p class="text-label-sm font-label-sm text-outline uppercase tracking-widest mb-3">Backend</p>
+<div class="flex flex-wrap gap-3">
+<div class="neumorphic-outset px-4 py-2 rounded-xl text-secondary font-bold">Node.js</div>
+<div class="neumorphic-outset px-4 py-2 rounded-xl text-secondary font-bold">Python</div>
+<div class="neumorphic-outset px-4 py-2 rounded-xl text-secondary font-bold">PostgreSQL</div>
+</div>
+</div>
+<div>
+<p class="text-label-sm font-label-sm text-outline uppercase tracking-widest mb-3">Design</p>
+<div class="flex flex-wrap gap-3">
+<div class="neumorphic-outset px-4 py-2 rounded-xl text-tertiary font-bold">Figma</div>
+<div class="neumorphic-outset px-4 py-2 rounded-xl text-tertiary font-bold">Systems Design</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Education -->
+<section class="neumorphic-outset p-8 rounded-3xl">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="school">school</span>
+                        Education
+                    </h2>
+<div class="space-y-6">
+<div>
+<h4 class="font-bold text-on-surface">M.S. Software Engineering</h4>
+<p class="text-secondary text-label-sm">Stanford University</p>
+<p class="text-outline text-[12px]">2016 — 2018</p>
+</div>
+<div class="h-[2px] w-full neumorphic-inset"></div>
+<div>
+<h4 class="font-bold text-on-surface">B.S. Computer Science</h4>
+<p class="text-secondary text-label-sm">MIT</p>
+<p class="text-outline text-[12px]">2012 — 2016</p>
+</div>
+</div>
+</section>
+<!-- Contact CTA -->
+<section class="neumorphic-outset p-8 rounded-3xl bg-primary-container/5">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-4">Let's Collaborate</h2>
+<p class="text-secondary mb-8">Currently available for high-impact projects and innovative leadership roles.</p>
+<div class="space-y-4">
+<button class="w-full neumorphic-outset neumorphic-button-active bg-primary text-on-primary font-bold py-4 rounded-2xl flex justify-center items-center gap-3 transition-all">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+                            Send a Message
+                        </button>
+<div class="flex justify-between gap-4">
+<button class="flex-1 neumorphic-outset neumorphic-button-active p-4 rounded-2xl flex justify-center items-center">
+<span class="material-symbols-outlined text-primary" data-icon="mail">mail</span>
+</button>
+<button class="flex-1 neumorphic-outset neumorphic-button-active p-4 rounded-2xl flex justify-center items-center">
+<span class="material-symbols-outlined text-primary" data-icon="share">share</span>
+</button>
+</div>
+</div>
+</section>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full flex flex-col items-center gap-element-gap mt-section-margin pb-section-margin">
+<div class="w-full h-1 max-w-7xl mx-auto neumorphic-inset px-container-padding"></div>
+<div class="text-primary font-bold font-headline-md text-headline-md pt-8">Portfolio.OS</div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">GitHub</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Dribbble</a>
+</div>
+<p class="text-secondary font-body-md text-body-md mt-4">© 2024 Design Portfolio. Crafted with Soft UI.</p>
+</footer>
+<script>
+        // Micro-interactions for button visual feedback
+        document.querySelectorAll('.neumorphic-button-active').forEach(button => {
+            button.addEventListener('mousedown', () => {
+                button.classList.remove('neumorphic-outset');
+                button.classList.add('neumorphic-inset');
+            });
+            button.addEventListener('mouseup', () => {
+                button.classList.remove('neumorphic-inset');
+                button.classList.add('neumorphic-outset');
+            });
+            button.addEventListener('mouseleave', () => {
+                button.classList.remove('neumorphic-inset');
+                button.classList.add('neumorphic-outset');
+            });
+        });
+
+        // Dynamic light source tracking (optional visual flair)
+        document.addEventListener('mousemove', (e) => {
+            const x = (e.clientX / window.innerWidth - 0.5) * 5;
+            const y = (e.clientY / window.innerHeight - 0.5) * 5;
+            // Subtle shift logic could go here, but kept simple for core aesthetic
+        });
+    </script>
+</body></html>

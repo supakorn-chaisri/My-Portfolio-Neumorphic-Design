@@ -1,0 +1,34 @@
+{
+  "navbar": {
+    "home": "Home",
+    "projects": "Projects",
+    "experience": "Experience",
+    "skills": "Skills",
+    "contact": "Contact",
+    "hireMe": "Hire Me"
+  },
+  "hero": {
+    "greeting": "Hello, I'm {name}.",
+    "profileUrl": "/img/profile.jpg"
+  },
+  "experience": {
+    "title": "Work Experience"
+  },
+  "projectGallery": {
+    "title": "Featured Projects",
+    "allProjects": "All Projects"
+  },
+  "skills": {
+    "title": "Skills",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "design": "Design",
+    "tools": "Tools"
+  },
+  "education": {
+    "title": "Education"
+  },
+  "address": {
+    "title": "Contact"
+  }
+}

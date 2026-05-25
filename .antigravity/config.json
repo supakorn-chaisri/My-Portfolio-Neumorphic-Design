@@ -1,0 +1,111 @@
+{
+  "$schema": "Antigravity Agent Configuration — Auto-Sync & Scheduled Tasks Layer",
+  "version": "1.1.0",
+  "autoSync": {
+    "enabled": true,
+    "description": "Watches for file changes in context-bounded feature directories and runs compatibility validation scans automatically.",
+    "watchPaths": [
+      "src/features/addresses/",
+      "src/features/contact-form/",
+      "src/features/education/",
+      "src/features/experience/",
+      "src/features/profile/",
+      "src/features/project-gallery/",
+      "src/features/skills/"
+    ],
+    "ignorePaths": [
+      "node_modules/",
+      ".next/",
+      ".git/",
+      "stitch_neumorphic_portfolio_design/"
+    ],
+    "triggers": [
+      "onFileChange",
+      "onFileSave",
+      "onFileCreate",
+      "onFileDelete"
+    ],
+    "onChangeActions": [
+      {
+        "name": "contextBoundaryCheck",
+        "description": "Verify that no feature module imports internals from another feature module (only barrel index.ts imports allowed).",
+        "command": "grep -rn 'from.*features/' src/features/ --include='*.tsx' --include='*.ts'",
+        "failOnViolation": true,
+        "severity": "error",
+        "autoFix": false
+      },
+      {
+        "name": "atomicDesignValidation",
+        "description": "Ensure components follow Atomic Design hierarchy (atoms → molecules → organisms) and do not exceed the 150-line limit per file.",
+        "checks": [
+          "atoms must not import from molecules or organisms",
+          "molecules must not import from organisms",
+          "no single component file exceeds 150 lines of code"
+        ],
+        "failOnViolation": true,
+        "severity": "warning"
+      },
+      {
+        "name": "typescriptCompileCheck",
+        "description": "Run TypeScript compiler in no-emit mode to verify type safety across all modified features.",
+        "command": "npx tsc --noEmit",
+        "failOnViolation": true,
+        "severity": "error"
+      },
+      {
+        "name": "eslintCheck",
+        "description": "Run ESLint across the entire src/ directory to catch lint violations early.",
+        "command": "npm run lint",
+        "failOnViolation": false,
+        "severity": "warning"
+      }
+    ]
+  },
+  "scheduledTasks": {
+    "enabled": true,
+    "description": "Background tasks that run on a recurring schedule to maintain codebase health.",
+    "tasks": [
+      {
+        "id": "full-compatibility-scan",
+        "description": "Full production build verification to catch SSR/SSG rendering issues.",
+        "command": "npm run build",
+        "schedule": "0 */12 * * *",
+        "notes": "Runs every 12 hours. Ensures Turbopack can compile the full application without errors."
+      },
+      {
+        "id": "context-boundary-audit",
+        "description": "Deep scan for cross-feature import violations across all feature modules.",
+        "command": "grep -rn 'from.*features/' src/features/ --include='*.tsx' --include='*.ts'",
+        "schedule": "0 */6 * * *",
+        "notes": "Runs every 6 hours. Reports any direct cross-feature imports that bypass barrel exports."
+      },
+      {
+        "id": "api-auto-sync-ping",
+        "description": "Invoke the auto-sync API route to log compatibility status.",
+        "endpoint": "/api/auto-sync",
+        "method": "GET",
+        "schedule": "0 */6 * * *",
+        "notes": "Runs every 6 hours. Calls the internal API route that executes lint + tsc checks."
+      }
+    ]
+  },
+  "contextBoundary": {
+    "description": "Enforces strict isolation between feature modules as defined in AGENTS.md.",
+    "rules": [
+      "A component inside src/features/<featureA>/ must NEVER directly import from src/features/<featureB>/ internals.",
+      "Cross-feature communication must go through each feature's public barrel export (index.ts).",
+      "Global shared components (NeumorphicCard, NeumorphicButton, etc.) live in src/components/ and are importable by any feature.",
+      "Feature-specific atoms, molecules, and organisms must reside within their feature's components/ subdirectory.",
+      "All React components must be fully typed with TypeScript interfaces. Usage of 'any' type is prohibited."
+    ],
+    "featureModules": [
+      "addresses",
+      "contact-form",
+      "education",
+      "experience",
+      "profile",
+      "project-gallery",
+      "skills"
+    ]
+  }
+}

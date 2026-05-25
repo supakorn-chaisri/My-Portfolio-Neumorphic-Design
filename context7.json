@@ -1,0 +1,23 @@
+{
+  "project": {
+    "framework": "Next.js 16+",
+    "styling": "Tailwind CSS 4+",
+    "notes": {
+      "bundler": "Turbopack (stable default)",
+      "compiler": "React Compiler (stable)",
+      "caching": "Cache Components ('use cache' directive)",
+      "routing": "App Router (incremental prefetching, proxy.ts replacing middleware.ts)"
+    },
+    "rules": {
+      "forbidTailwindConfigJs": true,
+      "enforceCSSFirstThemeSystem": true,
+      "mandatoryOfflineDocsCheck": true,
+      "offlineDocsDirectory": ".context7/docs/"
+    },
+    "instructions": [
+      "CRITICAL: Do NOT create or generate a 'tailwind.config.js' file under any circumstances.",
+      "CRITICAL: All custom colors, typography, breakpoints, and neumorphic shadow definitions must be defined inside the CSS-first '@theme' block in the project's global stylesheet.",
+      "CRITICAL: You MUST read and verify current API structures in '.context7/docs/nextjs.md' and '.context7/docs/tailwindcss.md' before creating any new Next.js 16+ routes/components or Tailwind CSS 4+ classes."
+    ]
+  }
+}

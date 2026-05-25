@@ -1,0 +1,80 @@
+{
+  "profile": {
+    "name": "Supakorn Chaisri",
+    "title": "Programmer & IT Support",
+    "bio": "A skilled Programmer and IT Support Specialist with extensive experience in website and web application development utilizing C#.NET, .NET Core MVC, and MS SQL Server. Expert in creating Responsive Web Designs, implementing systems for kiosk displays, and efficiently managing data. Possesses a solid background in IT Support with a demonstrated ability to troubleshoot and resolve user technical issues promptly. Passionate about mastering new technologies to foster personal development and enhance the organization's performance.",
+    "location": "Bangkok, Thailand",
+    "availability": "Open to Work",
+    "portraitUrl": "/profile.jpg"
+  },
+  "experiences": [
+    {
+      "id": "exp-1",
+      "role": "Programmer & IT Support",
+      "company": "Oriental Management Co., Ltd.",
+      "period": "2022 — 2025",
+      "description": [
+        "- Developed websites using .NET Core MVC, Bootstrap, HTML, CSS",
+        "- Supported and resolved bugs for website and Kiosk users",
+        "- Managed SQL Server databases"
+      ]
+    },
+    {
+      "id": "exp-2",
+      "role": "Programmer",
+      "company": "IT-Cat Co., Ltd.",
+      "period": "2015 — 2022",
+      "description": [
+        "- Designed User Interfaces using HTML, CSS, jQuery, Bootstrap, ASP.NET",
+        "- Developed responsive websites compatible with mobile and tablet devices",
+        "- Designed and managed SQL Server databases",
+        "- Generated reports using Crystal Reports",
+        "- Provided support and resolved bugs for client projects"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "",
+      "description": "",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDknr6xqMBI5ohKGX9RTUybsfYx-WE_sgXrBAJaDWi55NYX1rBUE-ViF572NJQ3eYLKWIsstCpENLLHVjkH-tLt19_wKRy68FfrtIrIY09P4T0ZRjliszEhLC15YpX3nwUXjogTgMC4bz7FPLwX9IK6ElDmE5Vlzv-l4ynHCe-usDHEW72Oc3bi87hVyPOCd7XnzqDVpYHprCPM8-Nh7Tw_XZlbXmF70BHjistFNhosWGwwQ1yvEBfGw492GNrIVfZUB7ByXIvhV3jQ",
+      "tech": []
+    },
+    {
+      "id": "proj-2",
+      "title": "",
+      "description": "",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD3NQE1e_5qqh1FXxp2H0qSvmxFCEmSd1aX3SwDgfcd7yykQ9u16Fcjb48oDjwqa5zay6r-6-rDYIRgdEhKs7aweqyo4jx-zGm-5f7LAxrJKTqS_HLrl2ZUUcNVxC0PSU9FNbkl--m1epDxtEqS-3lKEMOjfLj-rcS35KO8I_YWFRnzIxVEFrr4TgqBL8x4TfVzQvn1x7Y827XlIVAFuAMHPP2F6vf9v_ubFtLIg94V2XnFQzlGeuWiv6NsNzeEhOGwL5oH5WIs_ys5",
+      "tech": []
+    }
+  ],
+  "skills": {
+    "frontend": ["React.js", "Next.js", "Tailwind CSS", "TypeScript", "HTML", "CSS", "JavaScript", "Jquery", "Bootstrap"],
+    "backend": ["C#", ".NET", "SQL Server", "PostgreSQL"],
+    "design": ["Figma", "Photoshop", "google stitch"],
+    "tools": ["Visual Studio Code", "Gitlab", "GitHub", "Google Antigravity", "Openai Codex"]
+  },
+  "education": [
+    {
+      "id": "edu-1",
+      "degree": "Bachelor of Science - Computer Science",
+      "school": "Chiang Rai Rajabhat University",
+      "period": "2009 — 2015"
+    },
+    {
+      "id": "edu-2",
+      "degree": "High School (Science-Math)",
+      "school": "Chiang Rai Vidhayakhom School",
+      "period": "2015 — 2009"
+    }
+  ],
+  "addresses": {
+    "name": "Supakorn Chaisri",
+    "address": "City Home Srinakarin, Soi Lasalle, Bangna Tai, Bang Na, Bangkok 10260",
+    "email": "supakorn.chaisri.nick@gmail.com",
+    "phone": "0824961224",
+    "linkedin": "https://www.linkedin.com/",
+    "github": "https://github.com/supakorn-chaisri"
+  }
+}

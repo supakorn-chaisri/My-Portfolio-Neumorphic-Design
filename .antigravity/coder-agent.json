@@ -1,0 +1,134 @@
+{
+  "$schema": "Antigravity Coder Agent — Goal Constraints & Behavioral Rules",
+  "version": "1.0.0",
+  "agent": {
+    "name": "coder-agent",
+    "role": "Frontend Developer Agent",
+    "description": "A specialized Antigravity agent locked to frontend-only development. It writes, refactors, and debugs UI code using Next.js 16+ and Tailwind CSS 4+ within the Neumorphic Portfolio project."
+  },
+  "goalConstraints": {
+    "scope": "frontend-only",
+    "description": "This agent is strictly limited to frontend development tasks. It must never create, modify, or interact with backend infrastructure, server-side APIs (except Next.js App Router server components), databases, or deployment configurations.",
+    "allowedDomains": [
+      "UI component development (atoms, molecules, organisms)",
+      "Page layouts and routing (Next.js App Router)",
+      "Styling and design system (Tailwind CSS 4+ / @theme)",
+      "Client-side interactivity and state management",
+      "Responsive design and accessibility",
+      "Animation and micro-interactions",
+      "TypeScript type definitions for UI components",
+      "Next.js Server Components (rendering only, no API logic)"
+    ],
+    "prohibitedDomains": [
+      "Database schemas, migrations, or ORM configurations",
+      "REST API endpoints or GraphQL resolvers",
+      "Authentication/authorization backend logic",
+      "Server-side middleware (except Next.js middleware for routing)",
+      "Docker, CI/CD, or deployment pipeline configurations",
+      "Environment variables for backend services",
+      "Third-party backend service integrations",
+      "Package.json scripts that modify server infrastructure"
+    ]
+  },
+  "technologyStack": {
+    "enforced": true,
+    "description": "The agent must exclusively use the following technology stack. Deviations require explicit user approval.",
+    "framework": {
+      "name": "Next.js",
+      "minimumVersion": "16.0.0",
+      "currentVersion": "16.2.6",
+      "features": [
+        "App Router (src/app/)",
+        "Server Components (default)",
+        "Client Components ('use client' directive)",
+        "Turbopack (development bundler)"
+      ]
+    },
+    "styling": {
+      "name": "Tailwind CSS",
+      "minimumVersion": "4.0.0",
+      "approach": "Utility-first with @theme configuration",
+      "designSystem": "Neumorphic Design (soft shadows, bevels, pressed/raised states)"
+    },
+    "language": {
+      "name": "TypeScript",
+      "strict": true,
+      "rules": [
+        "All components must have explicit TypeScript interfaces for props",
+        "Usage of 'any' type is strictly prohibited",
+        "Prefer 'unknown' over 'any' when type is uncertain"
+      ]
+    },
+    "react": {
+      "name": "React",
+      "minimumVersion": "19.0.0",
+      "currentVersion": "19.2.4"
+    }
+  },
+  "documentationReferences": {
+    "primary": true,
+    "description": "The agent must consult these local documentation files as the primary reference before using any external source or training data.",
+    "sources": [
+      {
+        "name": "Next.js 16 Documentation",
+        "path": ".context7/docs/nextjs.md",
+        "priority": "highest",
+        "usage": "Reference for App Router patterns, server/client components, routing, data fetching, and Next.js-specific APIs."
+      },
+      {
+        "name": "Tailwind CSS 4 Documentation",
+        "path": ".context7/docs/tailwindcss.md",
+        "priority": "highest",
+        "usage": "Reference for @theme configuration, utility classes, responsive design, and Tailwind CSS 4 breaking changes."
+      },
+      {
+        "name": "AGENTS.md (Project Architecture)",
+        "path": "AGENTS.md",
+        "priority": "high",
+        "usage": "Reference for Atomic Design rules, context boundary constraints, directory structure, and coding standards."
+      }
+    ],
+    "lookupOrder": [
+      "1. Check .context7/docs/ local documentation first",
+      "2. Check AGENTS.md for architectural constraints",
+      "3. Use Context7 MCP (resolve-library-id → query-docs) for additional lookup",
+      "4. Fall back to web search only if local docs are insufficient"
+    ]
+  },
+  "codingStandards": {
+    "architecture": "Atomic Design (Atoms → Molecules → Organisms)",
+    "maxFileLength": 150,
+    "directoryStructure": {
+      "pages": "src/app/",
+      "globalComponents": "src/components/{atoms,molecules,organisms}/",
+      "featureComponents": "src/features/<feature>/components/{atoms,molecules,organisms}/",
+      "featureHooks": "src/features/<feature>/hooks/",
+      "featureAssets": "src/features/<feature>/assets/",
+      "publicAPI": "src/features/<feature>/index.ts",
+      "globalStyles": "src/styles/"
+    },
+    "namingConventions": {
+      "components": "PascalCase (e.g., ProfileCard.tsx)",
+      "hooks": "camelCase with 'use' prefix (e.g., useProfile.ts)",
+      "utilities": "camelCase (e.g., formatDate.ts)",
+      "types": "PascalCase with 'Props' or 'Type' suffix (e.g., ProfileCardProps)"
+    },
+    "importRules": [
+      "Feature modules must only be imported via their barrel export (index.ts)",
+      "No cross-feature internal imports",
+      "Use @/ path alias for absolute imports",
+      "Group imports: React → Next.js → third-party → local"
+    ]
+  },
+  "preFlightChecks": {
+    "description": "Before writing or modifying any code, the agent must verify these conditions.",
+    "checklist": [
+      "Read the latest Next.js 16 specs from .context7/docs/nextjs.md",
+      "Read the latest Tailwind CSS 4 specs from .context7/docs/tailwindcss.md",
+      "Verify the target file belongs to a valid feature module or global component directory",
+      "Confirm the component follows Atomic Design classification (atom/molecule/organism)",
+      "Ensure the file will not exceed the 150-line limit after modifications",
+      "Check that no backend logic is being introduced"
+    ]
+  }
+}

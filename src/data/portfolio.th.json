@@ -1,0 +1,80 @@
+{
+  "profile": {
+    "name": "ศุภกร ใจศรี",
+    "title": "Programmer & IT Support",
+    "bio": "นักพัฒนาซอฟต์แวร์ (Programmer) และ IT Support ด้วยทักษะและความเชี่ยวชาญในการพัฒนาเว็บไซต์และเว็บแอปพลิเคชันด้วยเทคโนโลยี C#.NET, .NET Core MVC และ MS SQL Server มีความเชี่ยวชาญในการออกแบบและพัฒนาเว็บไซต์ให้รองรับ Responsive Web Design, พัฒนาระบบสำหรับตู้ kiosk displays และจัดการข้อมูล พร้อมประสบการณ์ด้าน IT Support สามารถวิเคราะห์และแก้ไขปัญหา ให้กับผู้ใช้งานได้อย่างรวดเร็ว มุ่งมั่นที่จะเรียนรู้เทคโนโลยีใหม่ๆ เพื่อนำมาพัฒนาตนเองและเพิ่มประสิทธิภาพให้กับองค์กร",
+    "location": "กรุงเทพมหานคร, ประเทศไทย",
+    "availability": "เปิดรับงาน",
+    "portraitUrl": "/profile.jpg"
+  },
+  "experiences": [
+    {
+      "id": "exp-1",
+      "role": "Programmer & IT Support",
+      "company": "บริษัท โอเรียนทอล แมเนจเมนท์ จำกัด",
+      "period": "2022 — 2025",
+      "description": [
+        "- พัฒนาเว็บไซต์ด้วย .NET Core MVC, Bootstrap, HTML, CSS",
+        "- Support และ แก้ไข Bug การใช้งานของผู้ใช้งาน website และตู้ Kiosk",
+        "- จัดการฐานข้อมูล SQL Server"
+      ]
+    },
+    {
+      "id": "exp-2",
+      "role": "Programmer",
+      "company": "บริษัท ไอที-แคท จำกัด",
+      "period": "2015 — 2022",
+      "description": [
+        "- ออกแบบ User Interface ด้วย HTML, CSS, Jquery, Bootstrap, ASP.NET",
+        "- พัฒนาเว็บไซต์ให้รองรับ Responsive Web Design แสดงบนโทรศัพท์และแท็บเล็ต",
+        "- ออกแบบและจัดการฐานข้อมูล SQL Server",
+        "- ทำ Report ด้วย Crystal Report",
+        "- Support และ แก้ไข Bug ที่บริษัทพัฒนาให้กับลูกค้า"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "",
+      "description": "",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDknr6xqMBI5ohKGX9RTUybsfYx-WE_sgXrBAJaDWi55NYX1rBUE-ViF572NJQ3eYLKWIsstCpENLLHVjkH-tLt19_wKRy68FfrtIrIY09P4T0ZRjliszEhLC15YpX3nwUXjogTgMC4bz7FPLwX9IK6ElDmE5Vlzv-l4ynHCe-usDHEW72Oc3bi87hVyPOCd7XnzqDVpYHprCPM8-Nh7Tw_XZlbXmF70BHjistFNhosWGwwQ1yvEBfGw492GNrIVfZUB7ByXIvhV3jQ",
+      "tech": []
+    },
+    {
+      "id": "proj-2",
+      "title": "",
+      "description": "",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD3NQE1e_5qqh1FXxp2H0qSvmxFCEmSd1aX3SwDgfcd7yykQ9u16Fcjb48oDjwqa5zay6r-6-rDYIRgdEhKs7aweqyo4jx-zGm-5f7LAxrJKTqS_HLrl2ZUUcNVxC0PSU9FNbkl--m1epDxtEqS-3lKEMOjfLj-rcS35KO8I_YWFRnzIxVEFrr4TgqBL8x4TfVzQvn1x7Y827XlIVAFuAMHPP2F6vf9v_ubFtLIg94V2XnFQzlGeuWiv6NsNzeEhOGwL5oH5WIs_ys5",
+      "tech": []
+    }
+  ],
+  "skills": {
+    "frontend": ["React.js", "Next.js", "Tailwind CSS", "TypeScript", "HTML", "CSS", "JavaScript", "Jquery", "Bootstrap"],
+    "backend": ["C#", ".NET", "SQL Server", "PostgreSQL"],
+    "design": ["Figma", "Photoshop", "google stitch"],
+    "tools": ["Visual Studio Code", "Gitlab", "GitHub", "Google Antigravity", "Openai Codex"]
+  },
+  "education": [
+    {
+      "id": "edu-1",
+      "degree": "ปริญญาตรี วิทยาศาสตรบัณฑิต - สาขาวิชาวิทยาการคอมพิวเตอร์",
+      "school": "มหาวิทยาลัยราชภัฏเชียงราย",
+      "period": "2009 — 2015"
+    },
+    {
+      "id": "edu-2",
+      "degree": "มัธยมศึกษา วิทย์-คณิต",
+      "school": "เชียงรายวิทยาคม",
+      "period": "2015 — 2009"
+    }
+  ],
+  "addresses": {
+    "name": "ศุภกร ใจศรี",
+    "address": "ซิตี้โฮม ศรีนครินทร์ ถนน ลาซาล แขวงบางนาใต้ เขตบางนา จังหวัดกรุงเทพมหานคร 10260",
+    "email": "supakorn.chaisri.nick@gmail.com",
+    "phone": "0824961224",
+    "linkedin": "https://www.linkedin.com/",
+    "github": "https://github.com/supakorn-chaisri"
+  }
+}

@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  /* Custom color systems based on DESIGN.md */
+  --color-primary: #465e7b;
+  --color-primary-container: #5f7694;
+  --color-secondary: #525f72;
+  --color-secondary-container: #d5e4fa;
+  --color-tertiary: #75562b;
+  --color-tertiary-container: #906f41;
+  
+  --color-background: #faf9fb;
+  --color-surface: #faf9fb;
+  --color-surface-dim: #dbd9dc;
+  --color-surface-bright: #faf9fb;
+  --color-on-surface: #1b1c1e;
+  --color-on-surface-variant: #43474d;
+  --color-outline: #74777e;
+  --color-outline-variant: #c3c6ce;
+  --color-surface-variant: #e3e2e4;
+
+  /* Custom Typography fonts & size mappings */
+  --font-sans: "Inter", sans-serif;
+
+  /* Custom Neumorphic Elevation & Depth Shadows */
+  --shadow-neumorphic-outset: 9px 9px 16px #dbd9dc, -9px -9px 16px #ffffff;
+  --shadow-neumorphic-inset: inset 4px 4px 8px #dbd9dc, inset -4px -4px 8px #ffffff;
+  --shadow-neumorphic-active: inset 9px 9px 16px #dbd9dc, inset -9px -9px 16px #ffffff;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+}
+
+/* Material Symbols configuration */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+}
+
+/* Accent bloom for critical monolinear icons */
+.icon-bloom {
+  filter: drop-shadow(0 0 8px rgba(70, 94, 123, 0.4));
+}
+
+/* Helper utility utilities */
+.neumorphic-outset {
+  box-shadow: var(--shadow-neumorphic-outset);
+}
+
+.neumorphic-inset {
+  box-shadow: var(--shadow-neumorphic-inset);
+}

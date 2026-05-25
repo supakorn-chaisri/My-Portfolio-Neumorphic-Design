@@ -1,0 +1,34 @@
+{
+  "navbar": {
+    "home": "หน้าแรก",
+    "projects": "ผลงาน",
+    "experience": "ประสบการณ์",
+    "skills": "ทักษะ",
+    "contact": "ติดต่อ",
+    "hireMe": "จ้างงาน"
+  },
+  "hero": {
+    "greeting": "สวัสดีครับ, ผม {name}",
+    "profileUrl": "/img/profile.jpg"
+  },
+  "experience": {
+    "title": "ประสบการณ์การทำงาน"
+  },
+  "projectGallery": {
+    "title": "ผลงานที่โดดเด่น",
+    "allProjects": "ผลงานทั้งหมด"
+  },
+  "skills": {
+    "title": "ทักษะ",
+    "frontend": "Front-end",
+    "backend": "Back-end",
+    "design": "Design",
+    "tools": "Tools"
+  },
+  "education": {
+    "title": "การศึกษา"
+  },
+  "address": {
+    "title": "ติดต่อ"
+  }
+}
